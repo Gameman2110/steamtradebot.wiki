@@ -1,0 +1,26 @@
+# Q & A
+
+These are good things to know before opening an issue or using the bot
+
+---
+
+Is it free?
+
+Yes, it is. Completely free to use and to copy. You can use this bot both commercially or privately. 
+
+I'm having problems setting it up. What should I do?
+
+First of all, read the "Install" section of the readme.MD page. If you're having more errors then I'd suggest you open an issue explaining your problem.
+
+I'm getting error messages!
+
+That's not good to hear! Please open an issue here: https://github.com/ThunbergOlle/SteamTradeBot/issues
+
+I want to help to contribute to this project!
+
+I would love to get more people contributing to this solo project! If you are an experienced developer then please contact me through email: olle.thunberg03@gmail.com
+
+What's this project coded with?
+
+It's based on NodeJS ( JavaScript )
+
