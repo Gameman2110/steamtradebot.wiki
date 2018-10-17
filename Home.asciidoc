@@ -1,0 +1,4 @@
+# Welcome to the SteamTradeBot wiki!
+
+### Content
+https://github.com/ThunbergOlle/SteamTradeBot/wiki/Q&A[Q&A]
